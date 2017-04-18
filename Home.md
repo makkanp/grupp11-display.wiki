@@ -7,9 +7,9 @@
 
 - **Krav** (_Kravansvarig_), [se länk](https://github.com/makkanp/grupp11-display/wiki/Krav)
 
-- **Arkitektur** (_Arkitekt_), [se länk](https://github.com/makkanp/grupp11-display/wiki/Arkitektur)
+- **Arkitektur** (_Charlie Mårtensson_), [se länk](https://github.com/makkanp/grupp11-display/wiki/Arkitektur)
 
-- **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), [se länk](https://github.com/makkanp/grupp11-display/wiki/Design)
+- **Design \& Utveckling** (_Utvecklingsansvarig_), [se länk](https://github.com/makkanp/grupp11-display/wiki/Design)
 - **Test** (_Testansvarig_ ), [se länk](https://github.com/makkanp/grupp11-display/wiki/Test)
 
 
