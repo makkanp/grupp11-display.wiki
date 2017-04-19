@@ -2,6 +2,8 @@ Den här sidan beskriver kod, kodmoduler, förslag på ansvarsområde för utvec
 
 
 ## Utveckling av kod
+Serversidan av 
+
 
 ### Kodkonvention
 Den rådande konventionen följer Oracles Java kodkonvention. En mer detaljerad beskrivning av konventionen återfinns [här](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html).
