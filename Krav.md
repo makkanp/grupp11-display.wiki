@@ -14,4 +14,4 @@
 
 ![](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/UseCaseFirstBild.png)
 
-![](https://gits-15.sys.kth.se/palmqvis/grupp11-display/blob/master/Dokument/Ska%CC%88rmavbild%202017-04-07%20kl.%2010.29.48.png?raw=true)
+![](grupp11-display/wiki/images/UseCase.png)
