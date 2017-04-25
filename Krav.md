@@ -1,10 +1,10 @@
-- **Funktionella Krav**
+**Funktionella Krav**
 - _Kunna skriva meddelanden till skärmen_
 - _Kunna ta bort meddelandet som står på skärmen_
 - _Raspberry pi skall kommunicera med internet_
 - _Via en dator/telefon kunna ändra texten över internet_
 
-- **Eventuella tillägg**
+**Eventuella tillägg**
 - _Kunna skriva ett meddelande som automatiskt försvinner efter en viss tid_
 - _Texten rullar om meddelande är för långt för skärmen_
 - _Visa dagens datum och tid_
