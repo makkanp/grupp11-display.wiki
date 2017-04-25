@@ -11,6 +11,7 @@
 - _Kunna visa exempelvis en adventsljusstake_
 - _Återanvända gamla meddelanden_
 
+**Use cases**
 
 ![](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/UseCaseFirstBild.png)
 
