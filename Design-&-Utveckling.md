@@ -19,7 +19,7 @@ Den här sidan beskriver kod, kodmoduler, förslag på ansvarsområde för utvec
 
 För att hålla en sådan liten koppling samt hög inkapsling som möjligt valde vi att använda oss av ramverket ID1354fw, med hjälp av det får vi en väldigt stabil och tydlig MVC-struktur över projektet. Ett tydligt klass-diagram skapades med hjälp av Astah och indelning av olika kodsegment delades ut till samtliga projektdeltagare. Se klassdiagrammet med indelningar här nedan.
 
-<a href="ClassDiagramWithColor"><img src="https://github.com/makkanp/grupp11-display/blob/master/wiki/images/ClassDiagramWithColor.png" align="left" height="448" width="1248" ></a>
+<a href="ClassDiagramWithColor"><img src="https://github.com/makkanp/grupp11-display/blob/master/wiki/images/ClassDiagramWithColor.png" align="left" height="600" width="1400" ></a>
 
 ## Fil-beroenden
 Filer (och paket) för kod är i analogi med arkitekturen (ger spårbarhet)
