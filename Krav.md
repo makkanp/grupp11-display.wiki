@@ -6,7 +6,7 @@
 
 **Eventuella tillägg**
 - _Kunna skriva ett meddelande som automatiskt försvinner efter en viss tid_
-- _Texten rullar om meddelande är för långt för skärmen_
+- _Texten rullar om meddelandet är för långt för skärmen_
 - _Visa dagens datum och tid_
 - _Kunna visa exempelvis en adventsljusstake_
 - _Återanvända gamla meddelanden_
