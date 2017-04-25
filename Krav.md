@@ -14,4 +14,4 @@
 
 ![](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/UseCaseFirstBild.png)
 
-![](grupp11-display/wiki/images/UseCase.png)
+![](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/UseCase.png)
