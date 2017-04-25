@@ -12,7 +12,7 @@ Den här sidan beskriver kod, kodmoduler, förslag på ansvarsområde för utvec
 
 -	Namngivning av variabler, konstanter, funktioner mm enligt…
 -	Filer och filnamn namnges enligt följande..
--	Test av kod och system kan läsas mer om [här] (https://github.com/makkanp/grupp11-display/wiki/Testing-Methods)
+-	Test av kod och system kan läsas mer om [här](https://github.com/makkanp/grupp11-display/wiki/Testing-Methods).
 -	Commit och push varje dag när vi jobbar med kod(innan hemgång), merge till master när tillfälle ges efter gemensamt beslut i projektgruppen.
 
 ## Ansvarsområden för utvecklare
