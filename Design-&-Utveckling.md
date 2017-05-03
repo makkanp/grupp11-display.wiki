@@ -28,7 +28,7 @@ För att hålla en sådan liten koppling samt hög inkapsling som möjligt valde
 Filer (och paket) för kod är i analogi med arkitekturen (ger spårbarhet)
 
 ## Filkataloger för kod
-
+![](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/Packet.png)
 ## Implementation i driftsmiljö
 
 ## Driftsanvisningar
