@@ -10,8 +10,11 @@ Den här sidan beskriver kod, kodmoduler, förslag på ansvarsområde för utvec
 
 - Koden skrivs enligt Oracles Java kodkonvention. En mer detaljerad beskrivning av konventionen återfinns [här](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html).
 
--	Namngivning av variabler, konstanter, funktioner mm enligt… camelcaseFunktion,PHP specifikt  HTML använder
--	Filer och filnamn namnges enligt följande..blabalba
+-	Namngivning gällande PHP ser ut som följande:  konstanter skrivs i All caps, klassnamn skrivs i Title Case,
+funktioner i Pascal case, variabler i pascal Case. 
+- Namngivning gällande HTML ser ut som följande: Attributenamn samt elementnamn skrivs i enbart små bokstäver, namn som innehåller flertalet ord skall använda bindestreck mellan varje ord. 
+
+-	Filer och filnamn namnges enligt HTML-filer använder enbart små bokstäver, PHP-filer i Title Case.
 -	Test av kod och system kan läsas mer om [här](https://github.com/makkanp/grupp11-display/wiki/Testing-Methods).
 -	Commit och push varje dag när vi jobbar med kod(innan hemgång), merge till master när tillfälle ges efter gemensamt beslut i projektgruppen.
 
