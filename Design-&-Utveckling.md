@@ -38,7 +38,4 @@ Filer (och paket) för kod är i analogi med arkitekturen (ger spårbarhet)
 ## Utveckling av kod
 Serversidan av 
 
-### Arkitektur (Development View)
-Här beskrivs en mer detaljerad arkitektur som syftar till att underlätta arbetet för involverade utvecklare.
-### Ansvarsområde
 
