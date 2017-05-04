@@ -23,7 +23,7 @@ V-MODELLEN
 1. Kan koden kompileras?
 2. Rätt namn på metoder?
 3. Går databasen ihop med integrationlagret? 
-4. Altrnativa die eller vardump satser som förhindrar att meddelandet bubblar upp i lagret. 
+4. Alternativa die eller vardump satser som förhindrar att meddelandet bubblar upp i lagret. 
 5. Fungerar det att sätta ihop till vidareutveckling?
 
 - Validation Testing: 
@@ -36,7 +36,7 @@ V-MODELLEN
 
 - System Testing:
 1. Utför tester som tar det i praktiken, ex. postas meddelandet när knappen trycks?
-2. Fungerar mjukvara ich hårdvara tillsammans?
+2. Fungerar mjukvara och hårdvara tillsammans?
 3. Passar skärmen till hemsidan?
 
 - User Acceptance Testing:
