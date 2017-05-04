@@ -34,7 +34,7 @@ V-MODELLEN
 5. Kommer den att sparas i databasen?
 6. Kan user cases bli testade och gå igenom?
 
--System Testing:
+- System Testing:
 1. Utför tester som tar det i praktiken, ex. postas meddelandet när knappen trycks?
 2. Fungerar mjukvara ich hårdvara tillsammans?
 3. Passar skärmen till hemsidan?
