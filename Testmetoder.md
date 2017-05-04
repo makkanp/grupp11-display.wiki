@@ -17,7 +17,7 @@
 V-MODELLEN
 ![V modellen](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/vmodellen.png) 
 
-Planerade mjukvarutester:
+### Planerade mjukvarutester:
 - Unit tester: Varje medlem testar sin kod lokalt så gott det går, för detta krävs inga specifikationer. Vid mer komplex kod krävs det Junit tester alternativt php motsvarande.
 - Integration Tester: När koden skall mergas, 
 1. Kan koden kompileras?
