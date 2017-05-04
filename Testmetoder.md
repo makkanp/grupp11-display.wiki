@@ -17,3 +17,27 @@
 V-MODELLEN
 ![V modellen](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/vmodellen.png) 
 
+Planerade mjukvarutester:
+- Unit tester: Varje medlem testar sin kod lokalt så gott det går, för detta krävs inga specifikationer. Vid mer komplex kod krävs det Junit tester alternativt php motsvarande.
+- Integration Tester: När koden skall mergas, 
+1. Kan koden kompileras?
+2. Rätt namn på metoder?
+3. Går databasen ihop med integrationlagret? 
+4. Altrnativa die eller vardump satser som förhindrar att meddelandet bubblar upp i lagret. 
+5. Fungerar det att sätta ihop till vidareutveckling?
+
+- Validation Testing: 
+1. Genomför produkten grundfunktionen att...
+2.
+3.
+4. Har ett meddelande kommit till databasen?
+5. Kommer den att sparas i databasen?
+6. Kan user cases bli testade och gå igenom?
+
+-System Testing:
+1. Utför tester som tar det i praktiken, ex. postas meddelandet när knappen trycks?
+2. Fungerar mjukvara ich hårdvara tillsammans?
+3. Passar skärmen till hemsidan?
+
+- User Acceptance Testing:
+1. Förstår kunden hur produkten skall användas?
