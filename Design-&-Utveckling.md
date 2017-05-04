@@ -10,8 +10,8 @@ Den här sidan beskriver kodkonventioner, kodmoduler, utvecklingsramverk och imp
 
 - Koden skrivs enligt Oracles Java kodkonvention. En mer detaljerad beskrivning av konventionen återfinns [här](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html).
 
--	Namngivning gällande PHP ser ut som följande:  konstanter skrivs i All caps, klassnamn skrivs i Title Case,
-funktioner i Pascal case, variabler i pascal Case. 
+-	Namngivning gällande PHP ser ut som följande:  konstanter skrivs i All caps, klassnamn skrivs i Title case,
+funktioner i Pascal case, variabler i Pascal case. 
 - Namngivning gällande HTML ser ut som följande: Attributenamn samt elementnamn skrivs i enbart små bokstäver, namn som innehåller flertalet ord skall använda bindestreck mellan varje ord. 
 
 -	Filer och filnamn namnges enligt HTML-filer använder enbart små bokstäver, PHP-filer i Title Case.
