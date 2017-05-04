@@ -34,8 +34,3 @@ Filer (och paket) för kod är i analogi med arkitekturen (ger spårbarhet)
 ## Driftsanvisningar
 
 
-
-## Utveckling av kod
-Serversidan av 
-
-
