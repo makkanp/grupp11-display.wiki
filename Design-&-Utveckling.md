@@ -1,4 +1,4 @@
-Den här sidan beskriver kod, kodmoduler, utvecklingsramverk och implementationsstruktur.
+Den här sidan beskriver kodkonventioner, kodmoduler, utvecklingsramverk och implementationsstruktur.
 
 
 # Design och utveckling
