@@ -8,7 +8,7 @@
 ***
 
 
-Den här sidan är en installations- och användarguide som stegvis beskriver hur applikationens källkod laddas ner och installeras samt hur applikationen används. Den här sidan specificerar även vilken mjukvara som måste vara förinstallerad för att applikationen ska fungera korrekt. 
+Den här sidan är en installationsguide som stegvis beskriver hur applikationens källkod laddas ner och installeras. Den här sidan specificerar även vilken mjukvara som måste vara förinstallerad för att applikationen ska fungera korrekt.
 
 ## Mjukvarukrav **(?)**
 För att applikationen ska fungera korrekt krävs det att följande mjukvara är korrekt installerad:
