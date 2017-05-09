@@ -1,6 +1,6 @@
 Den här sidan är en installations- och användarguide som stegvis beskriver hur applikationens källkod laddas ner och installeras samt hur applikationen används. Den här sidan specificerar även vilken mjukvara som måste vara förinstallerad för att applikationen ska fungera korrekt. 
 
-## Mjukvarukrav
+## Mjukvarukrav **(?)**
 För att applikationen ska fungera korrekt krävs det att följande mjukvara är korrekt installerad:
 * Apache 2 webbserver eller senare
 * MySQL version ? eller senare
@@ -35,15 +35,18 @@ unzip <filnamn>
 ```
 där `<filnamn>` är namnet på den .zip-fil vars innehåll ska extraheras.  
 <br/>
-De extraherade filerna måste de placeras under Apache-serverns webbrot. Rotmappen brukar benämnas som `www `, `www/html` eller `htdocs`. Webbroten brukar återfinnas under den specificerade sökvägen dit Apache installerades. Till exempel kan kan webbroten återfinnas vid C:\wamp\www om det föreslagna WAMP-paketet valdes att installeras under C:\ på Windows.
+De extraherade filerna måste de placeras under Apache-serverns webbrot. Rotmappen brukar benämnas som `www `, `www/html` eller `htdocs` eller liknande. Webbroten brukar återfinnas under den specificerade sökvägen dit Apache installerades. Till exempel kan webbroten hittas under `C:\wamp\www`, om det föreslagna WAMP-paketet valdes att installeras under `C:\` på Windows. Som ett andra exempel kan webbroten finnas under `/var/www/html` **(?)**, om det förslagna LAMP-paketet installerades på en GNU Linux distribution. Observera att sökvägen kan skilja beroende på distribution. Vid osäkerhet om vart webbroten kan återfinnas, kan Apache-serverns konfigurationsfil `httpd.conf` konsulteras genom att öppna denna med en textredigerare och sedan titta under `DocumentRoot` direktivet. För att applikationen ska fungera korrekt, är viktigt att hela den extraherade `grupp11-display` mappen placeras under webbroten. Innehållet av `grupp11-display` mappen får **ej** förekomma direkt under webbroten.
 
+### 3. Konfigurera Apache-servern
+<span style="color:red">**OBS: Detta steg gäller enbart för OS X och Linux system**</span>
+Applikationens ramverk kräver att URL-omskrivningar kan göras under webbroten via `.htaccess` filer. För att tillåta dessa omskrivningsregler kan det krävas att Apaches konfigurationsfil måste redigeras. Detta görs enligt följande:  
+1. Lokalisera och öppna Apaches konfigurationsfil `httpd.conf` med en textredigerare
+2. Hitta direktivet `<Directory />` och ersätt denna med följande kod:
 
-
-
-
-
-
-
-
-
-
+```aconf
+    <Directory />
+        Options FollowSymLinks
+        AllowOverride All
+    </Directory>
+```
+3. Spara och stäng konfigurationsfilen
