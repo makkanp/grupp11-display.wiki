@@ -15,7 +15,7 @@
 - User Acceptance Testing: Tester där slutanvändaren deltar i att testa produkten för att validera produkten mot deras krav.
 
 V-MODELLEN
-![V modellen](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/vmodellen.png) 
+![V modellen](https://github.com/makkanp/grupp11-display/blob/master/wiki/images/f78145012737209557f40dd43a309d65.jpg) 
 
 ### Planerade mjukvarutester:
 - Unit tester: Varje medlem testar sin kod lokalt så gott det går, för detta krävs inga specifikationer. Vid mer komplex kod krävs det Junit tester alternativt php motsvarande.
