@@ -1,4 +1,4 @@
-**Funktionella Krav**
+**Grundkrav**
 - _Kunna skriva meddelanden till skärmen_
 - _Ta bort meddelandet som står på skärmen_
 - _Raspberry pi skall kommunicera med internet_
