@@ -1,6 +1,6 @@
 Den här sidan är en installationsguide som stegvis beskriver hur applikationens källkod laddas ner och installeras. Den här sidan specificerar även vilken mjukvara som måste vara förinstallerad för att applikationen ska fungera korrekt.
 
-## Mjukvarukrav **(?)**
+## Mjukvarukrav
 För att applikationen ska fungera korrekt krävs det att följande mjukvara är korrekt installerad:
 * Apache 2 webbserver eller senare
 * MySQL version 5 eller senare
@@ -57,4 +57,5 @@ Applikationens ramverk kräver att URL-omskrivningar kan göras under webbroten 
 Källkoden kommer med en färdig .sql-fil som automatiskt skapar applikationens tabellstruktur i MySQL för en vald databas. Databastabellen genereras genom följande:
 1. Starta kommandotolken
 2. Navigera till den mapp som innehåller .sql-filen
-3. Utför kommandot `mysql < dump.sql`
+3. Logga in som root och använd .sql-filen genom utför kommandot `mysql -u root -p < dump.sql`
+4. Skriv in root-lösenordet
