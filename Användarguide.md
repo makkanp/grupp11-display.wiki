@@ -1,11 +1,13 @@
 # Instruktioner:
 
 På Raspberry Pi:
-1. Gå in på webbsidan: http://grp11.it.kth.se/grupp11-display
-2. Visa webbläsaren i helskärm med F11.
+1. Starta webbläsaren 
+2. Gå till webbsidan: http://grp11.it.kth.se/grupp11-display
+3. Visa webbläsaren i helskärmsläge. Detta kan göras genom att trycka på F11-tangenten på tangentbordet.
 
-Som användare på Dator:
-1. Webbsidan att uppdatera och ändra meddelanden på: http://grp11.it.kth.se/grupp11-display
-2. Tryck "Change Message" för att skriva in nytt meddelande som skall visas på skärmen.
-3. Skriv in meddelandet och tryck "Comment".
-4. Efter ca 1 min, visas meddelandet på skärmen.
+Skriv ett meddelande som användare på dator:
+1. Starta webbläsaren
+2. Gå till webbsidan: http://grp11.it.kth.se/grupp11-display
+3. Tryck på länken "Change Message" för att skriva ett nytt meddelande.
+4. Skriv in meddelandet och tryck "Comment".
+4. Efter ca 1-3 min, visas det nya meddelandet på skärmen.
