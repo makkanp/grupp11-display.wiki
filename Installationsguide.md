@@ -53,7 +53,7 @@ Applikationens ramverk kräver att URL-omskrivningar kan göras under webbroten 
 ```
 3. Spara och stäng konfigurationsfilen
 
-### 4. Generera databastabellen
+### 4. Generera databasen
 Källkoden kommer med en färdig .sql-fil som automatiskt skapar applikationens tabellstruktur i MySQL för en vald databas. Databastabellen genereras genom följande:
 1. Starta kommandotolken
 2. Navigera till den mappen "mysql" som innehåller .sql-filen
