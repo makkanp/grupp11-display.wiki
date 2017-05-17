@@ -56,6 +56,11 @@ Applikationens ramverk kräver att URL-omskrivningar kan göras under webbroten 
 ### 4. Generera databastabellen
 Källkoden kommer med en färdig .sql-fil som automatiskt skapar applikationens tabellstruktur i MySQL för en vald databas. Databastabellen genereras genom följande:
 1. Starta kommandotolken
-2. Navigera till den mapp som innehåller .sql-filen
-3. Logga in som root och använd .sql-filen genom utför kommandot `mysql -u root -p < dump.sql`
-4. Skriv in root-lösenordet
+2. Navigera till den mappen "mysql" som innehåller .sql-filen
+3. Generera databasen genom att utföra kommandot: 
+
+```sh
+mysql -u <username> -p < II1302.sql
+```
+
+där `<username>` är användarnamnet för databasanvändaren. Om användaren inte har ett lösenord kan `-p` flaggan ignoreras. **Observera** att kommandot kräver att användaren har rättigheter att skapa databaser. Vid osäkerhet kan "root" användas som användarnamn med motsvarande inloggningsuppgifter.
