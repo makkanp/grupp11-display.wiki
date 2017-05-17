@@ -1,20 +1,10 @@
-**Guide:**  
-
-| Symbol | Betydelse |
-|:------:|:-----------------------------:|
-| (?) | Inte färdig / Kräver revision |
-
-
-***
-
-
 Den här sidan är en installationsguide som stegvis beskriver hur applikationens källkod laddas ner och installeras. Den här sidan specificerar även vilken mjukvara som måste vara förinstallerad för att applikationen ska fungera korrekt.
 
 ## Mjukvarukrav **(?)**
 För att applikationen ska fungera korrekt krävs det att följande mjukvara är korrekt installerad:
 * Apache 2 webbserver eller senare
-* MySQL version ? eller senare
-* PHP version ? eller senare
+* MySQL version 5 eller senare
+* PHP version 5 eller senare
 * En webbläsare
 
 Det är rekommenderat att installera ett komplett programvarupaket så som _LAMP_, _WAMP_, _MAMP_ eller _XAMPP_ för att garantera att korrekt mjukvara installeras samt för att underlätta installationsprocessen. 
@@ -63,7 +53,7 @@ Applikationens ramverk kräver att URL-omskrivningar kan göras under webbroten 
 ```
 3. Spara och stäng konfigurationsfilen
 
-### 4. Generera databastabellen **(?)**
+### 4. Generera databastabellen
 Källkoden kommer med en färdig .sql-fil som automatiskt skapar applikationens tabellstruktur i MySQL för en vald databas. Databastabellen genereras genom följande:
 1. Starta kommandotolken
 2. Navigera till den mapp som innehåller .sql-filen
