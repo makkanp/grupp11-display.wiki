@@ -19,23 +19,21 @@ V-MODELLEN
 
 ### Planerade mjukvarutester:
 - Unit tester: Varje medlem testar sin kod lokalt så gott det går, för detta krävs inga specifikationer. Vid mer komplex kod krävs det Junit tester alternativt php motsvarande.
-- Integration Tester: När koden skall mergas, 
+
+- Integration Tester: Efter koden mergats, 
 1. Kan koden kompileras?
 2. Rätt namn på metoder?
-3. Går databasen ihop med integrationlagret? 
-4. Alternativa die eller vardump satser som förhindrar att meddelandet bubblar upp i lagret. 
-5. Fungerar det att sätta ihop till vidareutveckling?
+3. Fungerar databasen ihop med integrationlagret? 
 
 - Validation Testing: 
-1. Genomför produkten grundfunktionen att...
-2.
-3.
-4. Har ett meddelande kommit till databasen?
-5. Kommer den att sparas i databasen?
-6. Kan user cases bli testade och gå igenom?
+1. Genomför produkten grundfunktionen att visa text på skärmen?
+2. Genomför produkten grundfunktionen att använda internet för att byta text på skärmen?
+3. Genomför produkten grundfunktionen att texten anpassar sig till storleken på skärmen?
+4. Genomför produkten grundfunktionen att kunna ta bort ett meddelande?
+5. Har ett meddelande kommit till databasen och sparats?
 
 - System Testing:
-1. Utför tester som tar det i praktiken, ex. postas meddelandet när knappen trycks?
+1. Postas meddelandet när knappen trycks?
 2. Fungerar mjukvara och hårdvara tillsammans?
 3. Passar skärmen till hemsidan?
 
